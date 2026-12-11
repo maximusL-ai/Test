@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Liminal — Bug Reports</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../../main_style.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="noise-overlay"></div>
+    <header class="header">
+        <img src="../../Statics/logo.png" alt="Liminal Logo" class="logo-img">
+        <nav class="nav-links">
+            <a href="../MainPage/index.html" class="nav-item">Main</a>
+            <a href="../Library/index.html" class="nav-item">Library</a>
+            <a href="../Community/index.html" class="nav-item">Community</a>
+            <a href="index.html" class="nav-item active">Bug Report</a>
+            <a href="../AboutUs/index.html" class="nav-item">About us</a>
+        </nav>
+    </header>
+    <main class="main-container">
+        <div class="bug-report-content">
+            <h1 class="bug-report-title">BUGS</h1>
+            <p class="bug-report-sub">Report issues you find in the game</p>
+            <button id="write-report-btn" class="write-report-btn">WRITE YOUR OPINION</button>
+            <div id="bug-list" class="bug-list">
+                <div class="report-card">
+                    <div class="report-card-header">
+                        <span class="report-card-title">Bat</span>
+                        <span class="report-card-time">2026-08-26</span>
+                    </div>
+                    <div class="report-card-description">Bats are flying through the walls.</div>
+                </div>
+                <div class="report-card">
+                    <div class="report-card-header">
+                        <span class="report-card-title">Bat</span>
+                        <span class="report-card-time">2026-08-26</span>
+                    </div>
+                    <div class="report-card-description">Bats are flying through the walls.</div>
+                </div>
+            </div>
+        </div>
+    </main>
+    
+    <!-- Модалка для написания репорта -->
+    <div id="write-report-modal" class="modal-hidden">
+        <div class="modal-overlay">
+            <div class="modal-box">
+                <button id="modal-close-btn" class="modal-close">✕</button>
+                <h2 class="modal-title">WRITE YOUR OPINION</h2>
+                <p class="modal-sub">Describe the bug you found</p>
+                
+                <input id="bug-title-input" class="modal-input" type="text" placeholder="Bug title...">
+                <textarea id="bug-description-input" class="modal-textarea" rows="5" placeholder="Describe what happened..."></textarea>
+                
+                <div class="modal-file-upload">
+    <label for="bug-file-input" class="file-upload-label">UPLOAD SCREENSHOT</label>
+    <input id="bug-file-input" type="file" 
+           accept="image/jpeg,image/png,image/gif,image/webp" 
+           class="file-upload-input">
+    <div id="file-preview"></div>
+</div>
+                
+                <button id="submit-report-btn" class="modal-confirm">SUBMIT</button>
+            </div>
+        </div>
+    </div>
+    
+    <script src="bug.js"></script>
+</body>
+</html>

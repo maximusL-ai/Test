@@ -1,0 +1,132 @@
+a {
+    text-decoration: none;
+}
+
+.about-content {
+    width: 100%;
+    text-align: center;
+    padding: 40px 0;
+}
+
+.about-title {
+    font-size: 64px;
+    letter-spacing: 12px;
+    text-transform: uppercase;
+    color: #fff;
+    text-shadow: 0 0 40px rgba(109, 9, 240, 0.4), 0 0 80px rgba(109, 9, 240, 0.1);
+    margin-bottom: 20px;
+}
+
+.about-sub {
+    font-size: 18px;
+    color: var(--neon-green);
+    letter-spacing: 4px;
+    opacity: 0.8;
+    margin-bottom: 50px;
+}
+
+.links-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.link-card {
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(109, 9, 240, 0.2);
+    border-radius: 16px;
+    padding: 30px 20px;
+    transition: all 0.3s ease;
+    backdrop-filter: blur(5px);
+    cursor: pointer;
+}
+
+.link-card:hover {
+    border-color: var(--neon-green);
+    transform: translateY(-6px);
+    box-shadow: 0 0 30px rgba(109, 9, 240, 0.15);
+}
+
+.link-card .icon {
+    font-size: 40px;
+    display: block;
+    margin-bottom: 10px;
+}
+
+.link-card .name {
+    font-size: 18px;
+    font-weight: 700;
+    color: #fff;
+    margin-bottom: 5px;
+}
+
+.link-card .desc {
+    font-size: 13px;
+    color: rgba(255, 255, 255, 0.6);
+}
+
+.nav-item {
+    text-decoration: none;
+    color: rgba(255, 255, 255, 0.7);
+    font-size: 16px;
+    font-family: 'Space Mono', monospace;
+    padding: 8px 20px;
+    border: 1px solid transparent;
+    border-radius: 6px;
+    transition: 0.3s ease;
+}
+
+.nav-item:hover,
+.nav-item.active {
+    color: var(--neon-green);
+    border-color: var(--neon-green);
+    text-shadow: 0 0 10px var(--neon-green);
+    box-shadow: 0 0 20px rgba(109, 9, 240, 0.15);
+}
+
+.header-right {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.header-link {
+    text-decoration: none;
+    color: var(--neon-green);
+    font-size: 16px;
+    font-weight: 700;
+    padding: 8px 20px;
+    border: 1px solid var(--neon-green);
+    border-radius: 6px;
+    transition: 0.3s ease;
+    display: inline-block;
+}
+
+.header-link:hover {
+    background: var(--neon-green);
+    color: #000;
+    box-shadow: 0 0 20px var(--neon-green);
+}
+
+.logo-link {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+}
+
+.logo-img {
+    height: 40px;
+    width: auto;
+    display: block;
+    object-fit: contain;
+    border-radius: 4px;
+}
+
+@media (max-width: 800px) {
+    .links-grid {
+        grid-template-columns: 1fr;
+    }
+}

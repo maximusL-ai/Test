@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Liminal — Library</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../../main_style.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="noise-overlay"></div>
+    <header class="header">
+        <img src="../../Statics/logo.png" alt="Liminal Logo" class="logo-img">
+        <nav class="nav-links">
+            <a href="../MainPage/index.html" class="nav-item">Main</a>
+            <a href="#" class="nav-item active">Library</a>
+            <a href="../Community/index.html" class="nav-item">Community</a>
+            <a href="../BugReport/index.html" class="nav-item">Bug Report</a>
+            <a href="../AboutUs/index.html" class="nav-item">About us</a>
+        </nav>
+    </header>
+    <main class="main-container">
+        <div class="library-content">
+            <h1 class="library-title">LIBRARY</h1>
+            <p class="library-sub">All items from the game</p>
+            
+            <div class="library-tabs">
+                <button class="tab-btn active" data-category="knives">🔪 Knives</button>
+                <button class="tab-btn" data-category="hunters">🧟 Hunters</button>
+                <button class="tab-btn" data-category="hunter_abilities">⚔️ Hunter Abilities</button>
+                <button class="tab-btn" data-category="survivor_abilities">🏃 Survivor Abilities</button>
+            </div>
+            
+            <div id="items-container" class="items-grid"></div>
+        </div>
+    </main>
+    <div id="item-modal" class="modal-hidden">
+    <div class="modal-overlay">
+        <div class="modal-box item-modal-box">
+            <button id="modal-close-btn" class="modal-close">✕</button>
+            <div class="item-modal-content">
+                <div class="item-modal-image"></div>
+                <div class="item-modal-info">
+                    <h2 class="item-modal-name"></h2>
+                    <div class="item-modal-rarity"></div>
+                    <p class="item-modal-description"></p>
+                    <div class="item-modal-value">💰 <span></span></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+    <script src="library.js"></script>
+</body>
+</html>
